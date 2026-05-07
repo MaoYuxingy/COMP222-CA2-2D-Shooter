@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cjuvni7ekkevs"]
+
+[ext_resource type="Script" uid="uid://b1xisj6kykh5a" path="res://explosion.gd" id="1_q7epf"]
+[ext_resource type="AudioStream" uid="uid://cc2xh7ajxi7yt" path="res://impactWood_medium_003.wav" id="2_vxas0"]
+
+[node name="Explosion" type="CPUParticles2D" unique_id=289676910]
+emitting = false
+amount = 30
+one_shot = true
+explosiveness = 1.0
+spread = 180.0
+gravity = Vector2(0, 0)
+initial_velocity_min = 100.0
+initial_velocity_max = 200.0
+scale_amount_min = 4.0
+scale_amount_max = 8.0
+color = Color(1, 0.06439202, 0.009483491, 1)
+script = ExtResource("1_q7epf")
+
+[node name="BoomSound" type="AudioStreamPlayer" parent="." unique_id=281539740]
+stream = ExtResource("2_vxas0")

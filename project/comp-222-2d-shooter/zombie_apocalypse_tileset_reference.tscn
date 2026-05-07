@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dbkfxf3xsp26t"]
+
+[ext_resource type="Texture2D" uid="uid://c6w8c60ko7iig" path="res://Assets/Zombie Apocalypse Tileset Reference.png" id="1_7o1t1"]
+
+[node name="ZombieApocalypseTilesetReference" type="Sprite2D" unique_id=245204000]
+position = Vector2(510, 290)
+texture = ExtResource("1_7o1t1")
